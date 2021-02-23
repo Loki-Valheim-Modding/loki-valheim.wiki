@@ -4,5 +4,5 @@ Loki Modding is done with allowing the user to pick and chose by only downloadin
 
 At the moment to following mods exist:
 
-- [[Immersion]](Mods/Immersion)
-- [[First Person Mode]](Mods/First Person Mode)
+- [Immersion](Mods/Immersion)
+- [First Person Mode](Mods/First Person Mode)
