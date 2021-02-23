@@ -1,5 +1,3 @@
-# Auto Pickup Filter mod
-
 This mod allows you to configure the automatic loot pickup feature of the game. There are three modes, which you can cycle through with the `L` key by default. When starting the game, this mod starts in the `Block trash` mode.
 
 ### Block all
