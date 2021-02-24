@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Develop-a-Mod]]
+
 **Mods**
 - [[Immersion]]
 - [[First Person Mode]]
