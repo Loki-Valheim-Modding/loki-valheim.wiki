@@ -6,6 +6,7 @@ Valheim seems to be using mscorlib.dll 4.6.57.0 (.Net Framework 4.6)
 Follow the DLL lib copying instructions in the above "Getting Started", and copy them all to `Libs\`
 - All `assembly_*.dll` files from `<VALHEIM_DIR>\valheim_Data\Managed`
 - UnityEngine.dll (and UnityEngine.CoreModule.dll if needed): `<VALHEIM_DIR>\valheim_Data\Managed`
+   - Necessary because Valheim strips Unity assemblies: https://github.com/NeighTools/UnityDoorstop/issues/10
 - BepInEx & Harmony DLLs (see above link): 0Harmony.dll, BepInEx.Harmony.dll, BepInEx.dll
 
 ### Starting a new mod
