@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Develop-a-Mod]]
+[[Develop a Mod]]
 
 **Mods**
 - [[Immersion]]
