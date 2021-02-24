@@ -10,3 +10,7 @@ At the moment to following mods exist:
 - [[Death Announcer]]
 - [[Repair Items Anywhere]]
 - [[Stamina Rebalance]]
+
+## Compatibility
+
+All mods work for Valheim 0.145.6 (2021-02-16).
